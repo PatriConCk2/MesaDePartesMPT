@@ -1,0 +1,3 @@
+EXP-003|Rosa Vega Salas|Recurso o impugnacion|Recurso de apelacion|20/09/2026|Recibido
+EXP-001|Carlos Mendoza Ruiz|Licencia de funcionamiento|Licencia para bodega|15/10/2026|Recibido
+EXP-002|Luis Paredes Diaz|Solicitud administrativa general (FUT)|Solicitud de copia certificada|03/02/2026|Atendido
