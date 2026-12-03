@@ -17,6 +17,7 @@ Prototipo de consola en C# para registrar y consultar expedientes de la Mesa de 
 https://github.com/PatriConCk2/MesaDePartesMPT
 
 ## Qué hace el prototipo
+- Los expedientes se guardan como objetos de la clase `Expediente` en un arreglo que se amplía solo con `Array.Resize` (capacidad inicial 10, sin tope fijo).
 - Registra expedientes con código único (formato `EXP-001`), solicitante, tipo de trámite, asunto y fecha de recepción. El estado inicial es "Recibido".
 - Valida los datos: campos obligatorios, espacios sobrantes, formato del código, código no repetido, tipo de trámite (1 a 4), fecha real en formato DD/MM/AAAA y rechazo del carácter `|` en los textos.
 - Busca un expediente por su código con una función recursiva.
@@ -82,9 +83,18 @@ Tres expedientes de ejemplo (ficticios):
 Los casos de prueba (CP-01 a CP-21) están en el informe técnico, sección 8.
 
 ## Estructura del proyecto
-- `Program.cs`: código fuente del prototipo.
+- `Expediente.cs`: clase con los atributos codigo, solicitante, tipo, asunto, fecha y estado.
+- `Program.cs`: menú principal.
+- `Entrada.cs`: lectura y validación de datos del teclado.
+- `Validaciones.cs`: validación de fecha y formato de código.
+- `Busqueda.cs`: búsqueda recursiva.
+- `Gestion.cs`: registrar, buscar, listar, modificar y eliminar.
+- `Ordenamiento.cs`: ordenamiento por selección.
+- `Archivos.cs`: guardar y cargar `expedientes.txt`.
+- `Reportes.cs`: resumen con arreglo bidimensional.
+- `datos_ejemplo/expedientes.txt`: tres expedientes ficticios (copiar junto al ejecutable para probar la carga).
 - `MesaDePartesMPT.csproj`: configuración del proyecto.
-- `MPT_Mesa_de_Partes.psc`: diseño lógico en PSeInt.
+- Pseudocódigo en PSeInt (Estructura en lugar de clase; sin archivos): ver Anexo_B.
 - `README.md`: este archivo.
 
 ## Etapas de desarrollo (EF)

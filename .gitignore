@@ -480,3 +480,6 @@ $RECYCLE.BIN/
 
 # Vim temporary swap files
 *.swp
+
+# Datos de prueba locales (los de ejemplo estan en datos_ejemplo/)
+/expedientes.txt
