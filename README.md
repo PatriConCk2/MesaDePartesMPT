@@ -94,7 +94,7 @@ Los casos de prueba (CP-01 a CP-21) están en el informe técnico, sección 8.
 - `Reportes.cs`: resumen con arreglo bidimensional.
 - `datos_ejemplo/expedientes.txt`: tres expedientes ficticios (copiar junto al ejecutable para probar la carga).
 - `MesaDePartesMPT.csproj`: configuración del proyecto.
-- Pseudocódigo en PSeInt (Estructura en lugar de clase; sin archivos): ver Anexo_B.
+- `MPT_Mesa_de_Partes.psc`: pseudocódigo en PSeInt con arreglos paralelos y capacidad fija. PSeInt no permite clases ni archivos, por eso la clase `Expediente`, `Array.Resize` y la lectura y escritura de `expedientes.txt` solo existen en el código en C#.
 - `README.md`: este archivo.
 
 ## Etapas de desarrollo (EF)
