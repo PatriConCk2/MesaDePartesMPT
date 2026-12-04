@@ -1,18 +1,23 @@
+// Mesa de Partes de la MPT - Grupo 11
+// PSeInt no permite clases ni archivos: el codigo C# usa la clase Expediente y expedientes.txt,
+// aqui se representan con arreglos paralelos y mensajes. Capacidad fija (en C# crece con Array.Resize).
+// Indices base 1 (perfil por defecto de PSeInt).
+
 Algoritmo MesaDePartesMPT
 	Definir total, CAPACIDAD Como Entero
 	Definir opMenu Como Caracter
 	Definir codigos, solicitantes, tipos, asuntos, fechas, estados, tiposTramite, listaEstados Como Caracter
-	Dimension codigos[100]
-	Dimension solicitantes[100]
-	Dimension tipos[100]
-	Dimension asuntos[100]
-	Dimension fechas[100]
-	Dimension estados[100]
+	Dimension codigos[10]
+	Dimension solicitantes[10]
+	Dimension tipos[10]
+	Dimension asuntos[10]
+	Dimension fechas[10]
+	Dimension estados[10]
 	Dimension tiposTramite[4]
 	Dimension listaEstados[3]
 	
 	total <- 0
-	CAPACIDAD <- 100
+	CAPACIDAD <- 10
 	opMenu <- "0"
 	
 	tiposTramite[1] <- "Solicitud administrativa general (FUT)"
@@ -299,7 +304,7 @@ SubProceso BuscarExpediente(codigos, solicitantes, tipos, asuntos, fechas, estad
 	Definir cod Como Caracter
 	Definir pos como entero
 	
-	cod <- PedirTextoObligatorio("¿Cual es su codigo?")
+	cod <- PedirTextoObligatorio("Cual es su codigo?")
 	cod <- Mayusculas(cod)
 	pos <- BuscarPosicion(codigos,total,cod)
 	
@@ -388,7 +393,7 @@ SubProceso Registrar(codigos, solicitantes, tipos, asuntos, fechas, estados, tip
 	Definir codigo, solicitante, tipo, asunto, fecha Como Caracter
 	
 	Si total >= CAPACIDAD Entonces
-		Escribir "ERROR: capacidad completa."
+		Escribir "ERROR: capacidad completa. En C# el arreglo se amplia con Array.Resize."
 	SiNo
 		codigo <- PedirTextoObligatorio("Codigo (ej. EXP-001):")
 		codigo <- Mayusculas(codigo)
